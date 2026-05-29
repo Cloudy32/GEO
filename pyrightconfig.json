@@ -1,0 +1,11 @@
+{
+  "include": ["app", "tests", "alembic"],
+  "executionEnvironments": [
+    {
+      "root": ".",
+      "extraPaths": ["."]
+    }
+  ],
+  "typeCheckingMode": "basic",
+  "reportMissingImports": true
+}

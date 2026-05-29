@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: ai-geo-info-monitor
+Version: 0.1.0
+Summary: AI monitoring service for GEO info reasons and ad ideas
+Requires-Python: >=3.11
